@@ -1,0 +1,58 @@
+index.html
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>賃貸 vs 購入 シミュレーター</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏠 賃貸 vs 購入 シミュレーター</h1>
+
+    <label>毎月の家賃（円）</label>
+    <input type="number" id="rent">
+
+    <label>住宅価格（円）</label>
+    <input type="number" id="price">
+
+    <label>頭金（円）</label>
+    <input type="number" id="down">
+
+    <label>住宅ローン金利（%）</label>
+    <input type="number" id="interest" step="0.01">
+
+    <label>ローン返済年数</label>
+    <input type="number" id="loanYears">
+
+    <label>毎月の管理費・修繕費（円）</label>
+    <input type="number" id="management">
+
+    <label>固定資産税（年間・円）</label>
+    <input type="number" id="tax">
+
+    <label>住む予定年数</label>
+    <input type="number" id="livingYears">
+
+    <button onclick="calculate()">計算する</button>
+
+    <div class="result">
+        <h2>結果</h2>
+
+        <p id="rentResult"></p>
+
+        <p id="buyResult"></p>
+
+        <h3 id="message"></h3>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
